@@ -1,7 +1,9 @@
 <?php
 $list_features = array(
 	'More Premium Starter Sites',
-	'Popup Builder',
+	'Form Builder & Inbox',
+	'Advanced Popup Builder',
+	'Advanced Mega Menu Builder',
 	'Advanced Customizations',
 	'Testimonials & Team Builder',
 	'Dynamic Content Blocks',
@@ -26,20 +28,20 @@ $list_features = array(
 			</svg>
 		</i>
 		<div>
-			<h2 class="section-title"><?php esc_html_e( 'Build Without Limits with Pro', 'homelancer' ); ?></h2>
-			<p><?php esc_html_e( 'Unlock advanced customization, premium Starter Sites, more templates, WooCommerce features, and the complete Pro toolkit.', 'homelancer' ); ?>
+			<h2 class="section-title"><?php esc_html_e('Build Without Limits with Pro', 'homelancer'); ?></h2>
+			<p><?php esc_html_e('Unlock advanced customization, premium Starter Sites, more templates, WooCommerce features, and the complete Pro toolkit.', 'homelancer'); ?>
 			</p>
 			<div class="homelancer-spacer md"></div>
 			<button class="btn upsell-btn">
 				<a href="https://cozythemes.com/pricing-and-plans" target="_blank"
-					rel="noopener"><?php esc_html_e( 'Explore Pro →', 'homelancer' ); ?></a>
+					rel="noopener"><?php esc_html_e('Explore Pro →', 'homelancer'); ?></a>
 			</button>
 		</div>
 	</div>
 	<ul class="section features-section icon-list cols-grid cols-2">
 		<?php
-		foreach ( $list_features as $feature ) {
-			?>
+		foreach ($list_features as $feature) {
+		?>
 			<li class="icon-list-item">
 				<i class="list-icon">
 					<svg width="9" height="9" viewBox="0 0 7 6" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -47,9 +49,9 @@ $list_features = array(
 							stroke-linejoin="round" />
 					</svg>
 				</i>
-				<?php echo esc_html( $feature ); ?>
+				<?php echo esc_html($feature); ?>
 			</li>
-			<?php
+		<?php
 		}
 		?>
 	</ul>
